@@ -3,14 +3,13 @@ Right now the best way to create a new controller is just to copy one of the exa
 
 The controllers expect some variables to be set in the constructor that will get you up and running with a CRUD (create read update delete) system in no time
 
-### Title
+<dl>
+<dt>Title</dt>
+<dd>`$this->title  = 'Boats';`</dd>
 
-`$this->title  = 'Boats';`
-
-## list of fields to show on index page
-
-`$this->fields = ['name', 'build_date'];`
-
+<dt>list of fields to show on index page</dt>
+<dd>`$this->fields = ['name', 'build_date'];`</dd>
+</dl>
 
 ### Buttons.
 if not present creates an ADD button automagically. Set an empty array if you don't want any

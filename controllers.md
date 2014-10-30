@@ -11,7 +11,7 @@ The controllers expect some variables to be set in the constructor that will get
 <dd>`$this->fields = ['name', 'build_date'];`</dd>
 
 <dt>Buttons</dt>
-<dd>if not present creates an ADD button automagically. Set an empty array if you don't want any
+<dd>if not present creates an ADD button automagically. Set to an empty array if you don't want any
 <pre>
 $this->indexButtons = [
   [

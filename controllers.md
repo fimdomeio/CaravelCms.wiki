@@ -9,10 +9,9 @@ The controllers expect some variables to be set in the constructor that will get
 
 <dt>list of fields to show on index page</dt>
 <dd>`$this->fields = ['name', 'build_date'];`</dd>
-</dl>
 
-### Buttons.
-if not present creates an ADD button automagically. Set an empty array if you don't want any
+<dt>Buttons</dt>
+<dd>if not present creates an ADD button automagically. Set an empty array if you don't want any
 <pre>
 $this->indexButtons = [
   [
@@ -21,3 +20,5 @@ $this->indexButtons = [
   ],
 ];
 </pre>
+</dd>
+</dl>

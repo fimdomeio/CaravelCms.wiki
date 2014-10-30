@@ -4,7 +4,7 @@ Documentation
 * Install
 * [debugging](debugging)
 * running in development mode
-* controllers
+* [controllers](controllers)
 * models
 * views
 * deployment

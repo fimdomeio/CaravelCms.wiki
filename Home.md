@@ -6,6 +6,6 @@ Documentation
 * running in development mode
 * [controllers](controllers)
 * models
-* views
+* [views](views)
 * deployment
 * profit!

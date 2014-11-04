@@ -1,3 +1,5 @@
+## Forms
+
 We provide some simple macros to generate bootstrap compatible forms easily.
 
 Currently it creates the encompassing div the label and the input field. Currently there are macros for text password and textArea Fields. More will be added as needed.

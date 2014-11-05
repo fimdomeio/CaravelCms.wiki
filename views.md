@@ -20,12 +20,3 @@ You can take a look at the file at `views/macros/form.php`
       ['value' => VALUE, 'label' => 'BUTTONLABEL', 'checked' => true/false]
       ['value' => VALUE, 'label' => 'BUTTONLABEL']
     ])}}
-
-
-Ex.
-`{{Form::textField('name', 'Name')}}` generates:
-
-    <div class="form-group">
-      <label for="id-field-name" class="control-label">Name</label>
-      <input class="form-control" id="id-field-name" name="name" type="text">
-    </div>

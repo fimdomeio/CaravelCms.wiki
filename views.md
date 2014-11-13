@@ -1,3 +1,29 @@
+##Listing Content
+`@include('caravel::admin.elements.list')`
+
+#Adding and editing content
+Open a form:
+
+   @if(!isset($contents))
+   	{{ Form::open(array('action' => '\Fimdomeio\Caravel\BoatsController@store', 'files' => true)) }}
+	@else
+	{{ Form::model($contents, 
+   array(
+			'route' => array('boats.update', $contents->id),
+			'files' => true,
+			'method' => 'put'
+		)
+	)}}
+   @endif
+
+Close a form:
+   <div class="col-md-12 mmt lmb text-center">
+   	{{Form::submit('Save', array('class' => 'btn btn-success btn-lg')) }}
+   </div>
+   {{ Form::close() }}
+
+
+
 ## Forms
 
 We provide some simple macros to generate bootstrap compatible forms easily.

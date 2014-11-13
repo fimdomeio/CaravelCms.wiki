@@ -5,11 +5,11 @@
 Open a form:
 
     @if(!isset($contents))
-   	{{ Form::open(array('action' => '\Fimdomeio\Caravel\BoatsController@store', 'files' => true)) }}
+   	{{ Form::open(array('action' => 'NAMEController@store', 'files' => true)) }}
 	@else
 	{{ Form::model($contents, 
     array(
-			'route' => array('boats.update', $contents->id),
+			'route' => array('controller.update', $contents->id),
 			'files' => true,
 			'method' => 'put'
 		)

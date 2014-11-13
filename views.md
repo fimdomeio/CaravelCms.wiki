@@ -17,11 +17,11 @@ Open a form:
     @endif
 
 Close a form:
+
     <div class="col-md-12 mmt lmb text-center">
    	{{Form::submit('Save', array('class' => 'btn btn-success btn-lg')) }}
     </div>
     {{ Form::close() }}
-
 
 
 ## Forms

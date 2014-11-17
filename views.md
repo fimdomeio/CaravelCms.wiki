@@ -1,5 +1,5 @@
 ##Listing Content
-`@include('caravel::admin.elements.list')`
+`@include('admin.elements.list')`
 
 #Adding and editing content
 Open a form:

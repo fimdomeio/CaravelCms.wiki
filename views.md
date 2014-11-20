@@ -43,6 +43,6 @@ You can take a look at the file at `views/macros/form.php`
 
 #### RadioButtonsField
     {{Form::radioButtonsField('published', [
-      ['value' => VALUE, 'label' => 'BUTTONLABEL', 'checked' => true/false]
+      ['value' => VALUE, 'label' => 'BUTTONLABEL', 'checked' => true/false],
       ['value' => VALUE, 'label' => 'BUTTONLABEL']
     ])}}

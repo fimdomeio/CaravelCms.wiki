@@ -1,5 +1,7 @@
-Caravel provides some usefull commands for core developers.
+Caravel provides some usefull commands for developers.
 
-`php artisan build` will compile and copy js and less/css assets as needed. It also detects file changes so it's usefull to keep it running if you're changing js / less core files
-
-`php artisan test [append]` Will run the Caravel tests. The `append` option translates to behat --append-snippets 
+- `build` runs the build script and launches a live reload server at port 3000
+- `seed`	 cleans existing records and re-seeds the database"
+- `behat` Launches a headless browser and runs tests. Failed tests generate screenshots that are saved at test-results/.   
+- `dumpdb` dumps the database to a file at /vagrant/dbdumps/
+- `importdb` imports last dumped database

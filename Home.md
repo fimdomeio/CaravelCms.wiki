@@ -1,8 +1,8 @@
 Caravel a Laravel CMS
 
 Documentation 
-* [Install](install)
-* [running in development mode](developing)
+* [Installing](install)
+* [developing](developing)
 * [debugging](debugging) (needs review)
 * [controllers](controllers) (needs update)
 * models (needs update)

@@ -5,3 +5,4 @@ Caravel provides some usefull commands for developers.
 - `behat` Launches a headless browser and runs tests. Failed tests generate screenshots that are saved at test-results/.   
 - `dumpdb` dumps the database to a file at /vagrant/dbdumps/
 - `importdb` imports last dumped database
+- `update` re-runs the provision script updating any old packages from the vm and from caravel 

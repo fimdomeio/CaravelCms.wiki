@@ -1,0 +1,1 @@
+Caravel provides a pre-provisioned vm for speeding up deployment on development machines. It's simply just an ubuntu/trusty32 machine that has already ran the provision script.

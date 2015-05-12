@@ -8,4 +8,3 @@ Documentation
 * models (needs update)
 * [views](views) (needs update)
 * deployment
-* profit!
